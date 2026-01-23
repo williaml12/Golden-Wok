@@ -82,4 +82,4 @@ Feedback and suggestions are always welcome!
 
 ## 📝 License
 This project is shared for personal and educational purposes.
-All content is provided as-is and represents a sample restaurant website.
+All content is provided **as-is** and represents a sample restaurant website.
