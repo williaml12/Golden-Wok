@@ -56,7 +56,9 @@ cd Golden-Wok
 ### Run Locally
 
 Open `index.html` in your browser
+
 or
+
 Use a local server (optional):
 
 ```bash
