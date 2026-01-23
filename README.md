@@ -42,3 +42,44 @@ Golden-Wok/
 ├── images/            # Images and assets
 ├── js/                # JavaScript files (if applicable)
 └── README.md          # Project documentation
+```
+---
+
+## 🚀 Getting Started
+
+**Clone the Repository**
+```bash
+git clone https://github.com/williaml12/Golden-Wok.git
+cd Golden-Wok
+```
+
+**Run Locally**
+Open index.html in your browser
+or
+Use a local server (optional):
+```bash
+python -m http.server
+```
+
+---
+
+## 📌 Future Improvements
+- Add online ordering functionality
+- Improve menu filtering or search
+- Add animations and transitions
+- Improve accessibility (ARIA labels, contrast)
+- Add SEO optimization and meta tags
+
+---
+
+## 🙋‍♂️ Author
+Created by William Lu
+🔗 GitHub: https://github.com/williaml12
+
+Feedback and suggestions are always welcome!
+
+---
+
+## 📝 License
+This project is shared for personal and educational purposes.
+All content is provided as-is and represents a sample restaurant website.
