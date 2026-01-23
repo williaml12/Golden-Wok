@@ -47,18 +47,16 @@ Golden-Wok/
 
 ## 🚀 Getting Started
 
-**Clone the Repository**
+### Clone the Repository
 ```bash
 git clone https://github.com/williaml12/Golden-Wok.git
 cd Golden-Wok
 ```
 
-**Run Locally**
+### Run Locally
 
 Open `index.html` in your browser
-
 or
-
 Use a local server (optional):
 
 ```bash
